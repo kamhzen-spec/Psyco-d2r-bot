@@ -1,6 +1,6 @@
 <p align="center"><img src="img/logo.webp" alt="PSYCO" width="200" height="67"></p>
 
-# PSYCO — D2R Bot for Farming and Leveling
+# PSYCO — D2R Bot for Farming and Multiboxing
 
 PSYCO is a Windows bot for Diablo II: Resurrected on Battle.net and Steam, built for solo farming and multi-window setups. Run multiple D2R accounts side by side on one PC and manage every character's build, farming routes, and loot rules from a single dashboard.
 
