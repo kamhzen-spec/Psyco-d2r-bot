@@ -2,7 +2,7 @@
 
 # PSYCO — D2R Bot for Farming and Leveling
 
-PSYCO is a Windows bot for Diablo II: Resurrected on Battle.net and Steam. Set a build, farming routes, and loot rules for each character. From one dashboard you can see which game windows are active, where your characters are farming, and what they picked up.
+PSYCO is a Windows bot for Diablo II: Resurrected on Battle.net and Steam, built for solo farming and multi-window setups. Run multiple D2R accounts side by side on one PC and manage every character's build, farming routes, and loot rules from a single dashboard.
 
 [Official website](https://psyco-bot.online/) · [PSYCO Discord](https://discord.gg/sBNBF843C5) · [PSYCO on YouTube](https://www.youtube.com/@psycobot-d2r)
 
@@ -18,6 +18,7 @@ The dashboard clip shows a Sorceress on a Hell Countess run, with her current ro
 
 | In PSYCO | What you can do |
 | --- | --- |
+| **Multi-window management** | Run multiple D2R windows and Battle.net accounts from one dashboard on a single PC, with token-based login and optional No HD mode to keep memory usage low. |
 | **Farming routes** | Choose boss runs, level 85 areas, the Cow Level, Terror Zones, or a Worldstone Shard route. Set the rotation and difficulty for each character. |
 | **Leveling builds** | Use a dedicated leveling profile to run quests and assign skill and stat points. Use a farming profile when your character is ready to run a fixed route. |
 | **Pickit and inventory** | Write or review NIP rules in the Pickit editor, test items against the active profile, and lock the inventory cells you want to keep. |
