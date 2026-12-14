@@ -9,7 +9,6 @@
 
 <p align="center">
   <a href="https://psyco-bot.online/">Website &amp; Download</a> ·
-  <a href="https://psyco-bot.online/ru/">Русская версия</a> ·
   <a href="https://discord.gg/sBNBF843C5">Discord (24h Free Trial)</a> ·
   <a href="https://t.me/PsycoLicenseBot">Telegram Bot</a> ·
   <a href="https://www.youtube.com/@psycobot-d2r">YouTube</a>
@@ -68,17 +67,6 @@ Connect your own **Codex**, **OpenCode**, **Qoder**, **Gemini**, **OpenRouter**,
 <p align="center">
   <img src="img/pickit.en.webp" alt="PSYCO AI assistant proposing a Pickit rule and waiting for confirmation" width="501" height="582">
 </p>
-
-## Pricing & Free Trial
-
-| Plan | Price | Scope | Checkout |
-| --- | --- | --- | --- |
-| **24h Free Trial** | **FREE** | 1 per PC, activated inside the app | [Join Discord](https://discord.gg/sBNBF843C5) |
-| **Monthly (30 days)** | **$20** *(or 1500 Stars)* | 1 PC, unlimited D2R windows | [Buy Monthly](https://psyco-bot.online/license/buy?lang=en&plan=single) |
-| **Season Pass (90 days)** | **$50** *(or 3500 Stars · Save $10)* | 1 PC, unlimited D2R windows | [Buy Season Pass](https://psyco-bot.online/license/buy?lang=en&plan=season) |
-
-- **Payment Methods:** Crypto (`USDT TRC20` / `USDC Arbitrum One`) · Card / Apple Pay / Google Pay / Telegram Stars via [`@PsycoLicenseBot`](https://t.me/PsycoLicenseBot).
-- **Manual Renewal:** No auto-billing. Multi-PC packs are also available.
 
 ## Links & Support
 
