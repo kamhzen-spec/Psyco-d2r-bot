@@ -1,38 +1,87 @@
 <p align="center"><img src="img/logo.webp" alt="PSYCO" width="200" height="67"></p>
 
-# PSYCO — D2R Bot for Farming and Multiboxing
+<h1 align="center">PSYCO — D2R RotW Bot, Multibox Panel & Map Overlay</h1>
 
-PSYCO is a Windows bot for Diablo II: Resurrected on Battle.net and Steam, built for solo farming and multi-window setups. Run multiple D2R accounts side by side on one PC and manage every character's build, farming routes, and loot rules from a single dashboard.
+<p align="center">
+  <strong>One PC. Unlimited Windows. One Web Control Panel.</strong><br>
+  Windows automation suite for <strong>Diablo II: Resurrected (Reign of the Warlock)</strong> on Battle.net and Steam.
+</p>
 
-[Official website](https://psyco-bot.online/) · [PSYCO Discord](https://discord.gg/sBNBF843C5) · [PSYCO on YouTube](https://www.youtube.com/@psycobot-d2r)
+<p align="center">
+  <a href="https://psyco-bot.online/">Website &amp; Download</a> ·
+  <a href="https://psyco-bot.online/ru/">Русская версия</a> ·
+  <a href="https://discord.gg/sBNBF843C5">Discord (24h Free Trial)</a> ·
+  <a href="https://t.me/PsycoLicenseBot">Telegram Bot</a> ·
+  <a href="https://www.youtube.com/@psycobot-d2r">YouTube</a>
+</p>
 
-## See PSYCO in action
+<p align="center">
+  <img src="https://psyco-bot.online/assets/screens/feat-dashboard-live.webp" alt="PSYCO live multibox dashboard, run history, Armory drops, and AI assistant">
+</p>
 
-The dashboard clip shows a Sorceress on a Hell Countess run, with her current route and recent run results visible beside the game window. The second clip shows a closer view of the combat. These clips show an earlier build of PSYCO.
+## Video Demos
 
-![Animated PSYCO dashboard demo showing the character list, Countess route, run history, and live D2R window](img/panel.gif)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=Yh731ZhlcWo">
+        <img src="https://img.youtube.com/vi/Yh731ZhlcWo/mqdefault.jpg" alt="PSYCO Party Baal Runs Demo (RotW)">
+      </a><br>
+      <a href="https://www.youtube.com/watch?v=Yh731ZhlcWo"><strong>Companion Party Baal Runs (RotW)</strong></a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.youtube.com/watch?v=kSa_agNtX4A">
+        <img src="https://img.youtube.com/vi/kSa_agNtX4A/mqdefault.jpg" alt="PSYCO Safe Mode Demo">
+      </a><br>
+      <a href="https://www.youtube.com/watch?v=kSa_agNtX4A"><strong>Safe Mode &amp; Solo Farming Demo</strong></a>
+    </td>
+  </tr>
+</table>
 
-![Animated D2R combat clip in the Forgotten Tower](img/countess.gif)
+Also watch: [24h Key Hunt Showcase](https://www.youtube.com/watch?v=tumRhYa8Qgw)
 
-## D2R farming, loot, and character profiles
+## Why PSYCO?
 
-| In PSYCO | What you can do |
-| --- | --- |
-| **Multi-window management** | Run multiple D2R windows and Battle.net accounts from one dashboard on a single PC, with token-based login and optional No HD mode to keep memory usage low. |
-| **Farming routes** | Choose boss runs, level 85 areas, the Cow Level, Terror Zones, or a Worldstone Shard route. Set the rotation and difficulty for each character. |
-| **Leveling builds** | Use a dedicated leveling profile to run quests and assign skill and stat points. Use a farming profile when your character is ready to run a fixed route. |
-| **Pickit and inventory** | Write or review NIP rules in the Pickit editor, test items against the active profile, and lock the inventory cells you want to keep. |
-| **Runewords and the Cube** | Use the runeword planner to see what your runes can make, or configure Cube recipes for tasks such as rune upgrades and Grand Charm rerolls. |
-| **Control panel and history** | See each character's current route, difficulty, and latest error. Look back through completed runs, drops, and Chicken exits. |
-| **Automatic muling** | Configure mule characters so PSYCO can move items out of a nearly full shared stash and return to the farming character. |
-| **Potions and Chicken** | Set when your character or mercenary uses potions and when PSYCO exits a game for protection. |
+- **1 License = Unlimited Windows on 1 PC:** Run Battle.net and Steam clients side by side with token login and fast region switching — no per-window fees and no extra Maphack fee.
+- **D2R Reign of the Warlock (RotW) Ready:** Dedicated **Abyss**, **Mirrored Blades**, **Echoing Strike**, and **Leveling** builds — plus automatic **Bind Demon** for the **Fanaticism aura** across all supported builds.
+- **Companion / Party Mode:** Coordinated 2–8 window Baal and Chaos runs (Leader + Followers) on one PC.
+- **Built-in Map Overlay & Corner Minimap:** Full map reveal, exits, waypoints, shrines, and POIs for both manual play and multiboxing.
+- **Low-RAM NoHD Mode (~2 GB/window) & Window Hiding:** Keep windows hidden in the background with live panel previews and instant focus or Manual Play toggle.
+- **Armory & Automatic Muling:** Search gear and stashes across all characters from one panel, drop or sell junk, and auto-mule when your shared stash fills.
+- **All 8 Classes + Universal Mode:** Ready profiles for Warlock, Sorceress, Paladin, Barbarian, Assassin, Amazon, Druid, and Necromancer, plus a 2-skill Universal mode.
+- **Farming, Leveling, Cube & Runewords:** Bosses, Level 85 areas, Cow Level, Terror Zones, Worldstone Shards, Uber Organs & Torch runs, auto-leveling (Acts 1–5), 69 Horadric Cube recipes, Runeword planner & stat reroller.
+- **Pickit & Safe Input:** Visual Pickit editor + NIP rules, locked inventory slot protection, and mouse/keyboard emulation by default (packet casting strictly opt-in).
+- **Discord Integration:** Drop alerts, status updates, and bot control commands (`!start`, `!stop`, `!status`, `!stats`, `!drops`).
 
-## AI assistant for routes, gear, and Pickit
+## Built-in Map Overlay (Included)
 
-Select a character before asking for advice. The assistant can use that character's gear, resistances, stash, and run history to suggest a route, an upgrade, or a Pickit rule. Ask where your Sorceress can farm with her current gear, or describe the drop you want to keep. Review the proposal and apply supported changes from its card when you're ready.
+Full map reveal works standalone for manual play or alongside automated farming — no separate subscription required.
 
-<img src="img/pickit.en.webp" alt="PSYCO AI assistant proposing a Pickit rule and waiting for the player to approve it" width="501" height="582" loading="lazy">
+<p align="center">
+  <img src="https://psyco-bot.online/assets/screens/feat-open-map.webp" alt="PSYCO Built-in Map Overlay and Corner Minimap">
+</p>
 
-## Support and updates
+## Free Built-in AI Assistant
 
-We update PSYCO regularly and help players with builds, farming routes, and settings.
+Connect your own **Codex**, **OpenCode**, **Qoder**, **Gemini**, **OpenRouter**, **OpenAI**, or local **Ollama** inside the panel. Analyze gear, resistances, and run history, compare routes, or generate and test Pickit rules with one-click confirmation.
+
+<p align="center">
+  <img src="img/pickit.en.webp" alt="PSYCO AI assistant proposing a Pickit rule and waiting for confirmation" width="501" height="582">
+</p>
+
+## Pricing & Free Trial
+
+| Plan | Price | Scope | Checkout |
+| --- | --- | --- | --- |
+| **24h Free Trial** | **FREE** | 1 per PC, activated inside the app | [Join Discord](https://discord.gg/sBNBF843C5) |
+| **Monthly (30 days)** | **$20** *(or 1500 Stars)* | 1 PC, unlimited D2R windows | [Buy Monthly](https://psyco-bot.online/license/buy?lang=en&plan=single) |
+| **Season Pass (90 days)** | **$50** *(or 3500 Stars · Save $10)* | 1 PC, unlimited D2R windows | [Buy Season Pass](https://psyco-bot.online/license/buy?lang=en&plan=season) |
+
+- **Payment Methods:** Crypto (`USDT TRC20` / `USDC Arbitrum One`) · Card / Apple Pay / Google Pay / Telegram Stars via [`@PsycoLicenseBot`](https://t.me/PsycoLicenseBot).
+- **Manual Renewal:** No auto-billing. Multi-PC packs are also available.
+
+## Links & Support
+
+- **Download & Setup:** [psyco-bot.online](https://psyco-bot.online/) · [Русская версия](https://psyco-bot.online/ru/)
+- **Community & Support:** [Discord Server](https://discord.gg/sBNBF843C5)
+- **Telegram Bot:** [`@PsycoLicenseBot`](https://t.me/PsycoLicenseBot)
