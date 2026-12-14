@@ -20,24 +20,9 @@
 
 ## Video Demos
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=Yh731ZhlcWo">
-        <img src="https://img.youtube.com/vi/Yh731ZhlcWo/mqdefault.jpg" alt="PSYCO Party Baal Runs Demo (RotW)">
-      </a><br>
-      <a href="https://www.youtube.com/watch?v=Yh731ZhlcWo"><strong>Companion Party Baal Runs (RotW)</strong></a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://www.youtube.com/watch?v=kSa_agNtX4A">
-        <img src="https://img.youtube.com/vi/kSa_agNtX4A/mqdefault.jpg" alt="PSYCO Safe Mode Demo">
-      </a><br>
-      <a href="https://www.youtube.com/watch?v=kSa_agNtX4A"><strong>Safe Mode &amp; Solo Farming Demo</strong></a>
-    </td>
-  </tr>
-</table>
-
-Also watch: [24h Key Hunt Showcase](https://www.youtube.com/watch?v=tumRhYa8Qgw)
+| [![Companion Party Baal Runs (RotW)](https://img.youtube.com/vi/Yh731ZhlcWo/maxresdefault.jpg)](https://www.youtube.com/watch?v=Yh731ZhlcWo) | [![24h Key Hunt Showcase](https://img.youtube.com/vi/tumRhYa8Qgw/maxresdefault.jpg)](https://www.youtube.com/watch?v=tumRhYa8Qgw) | [![Safe Mode & Solo Farming](https://img.youtube.com/vi/kSa_agNtX4A/maxresdefault.jpg)](https://www.youtube.com/watch?v=kSa_agNtX4A) |
+| :---: | :---: | :---: |
+| **[Companion Party Baal Runs (RotW)](https://www.youtube.com/watch?v=Yh731ZhlcWo)** | **[24h Key Hunt Showcase](https://www.youtube.com/watch?v=tumRhYa8Qgw)** | **[Safe Mode & Solo Farming](https://www.youtube.com/watch?v=kSa_agNtX4A)** |
 
 ## Why PSYCO?
 
